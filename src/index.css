@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 20% 10%;
+    --foreground: 0 0% 98%;
+
+    --tile-empty: 220 15% 20%;
+    --tile-border: 220 10% 30%;
+    --tile-text: 0 0% 98%;
+    
+    --tile-correct: 145 70% 45%;
+    --tile-present: 45 95% 50%;
+    --tile-absent: 220 10% 25%;
+
+    --key-bg: 220 12% 35%;
+    --key-text: 0 0% 98%;
+    --key-hover: 220 12% 42%;
+
+    --primary: 145 70% 45%;
+    --primary-foreground: 220 20% 10%;
+
+    --secondary: 45 95% 50%;
+    --secondary-foreground: 220 20% 10%;
+
+    --radius: 0.375rem;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
